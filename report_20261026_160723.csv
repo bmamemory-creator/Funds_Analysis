@@ -1,0 +1,11 @@
+﻿фонд,статус,кількість_акцій,сума_ваг_акцій,дата_даних,помилка
+S&P 500 / IVV,OK,504,99.98000000000002,"Oct 23, 2026",
+Dow Jones Industrial Average / CIND,ERROR,0,,,403 Client Error: Forbidden for url: https://www.ishares.com/uk/professionals/en/products/253713/
+Russell 2000 / IWM,OK,1980,99.34,"Oct 23, 2026",
+Nikkei 225 / CNKY,OK,225,98.84,23/Oct/2026,
+MSCI Emerging Markets / EEM,OK,1184,99.46,"Oct 23, 2026",
+STOXX Europe 600 / EXSA,OK,603,99.61,23/Oct/2026,
+NASDAQ-100 / CNDX,OK,101,99.93,23/Oct/2026,
+FTSE 100 / ISF,OK,101,99.75999999999999,23/Oct/2026,
+DAX / iShares Core DAX,OK,40,99.92999999999999,23/Oct/2026,
+MSCI World / URTH,OK,1251,99.81,"Oct 23, 2026",
