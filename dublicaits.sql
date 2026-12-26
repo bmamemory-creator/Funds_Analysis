@@ -27,7 +27,8 @@ where f.stock in (
 )
 order by f.stock;
 
--- те ж саме
+-- the same
+
 select
     stock,
     coalesce(sum(case when fund = 'DAX / iShares Core DAX'        then percentage end), 0) as "DAX / iShares Core DAX",
